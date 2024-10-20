@@ -27,17 +27,14 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # local env files
-.env
 
 # vercel
 .vercel
 # vscode
-.vscode
 .contentlayer
 tsconfig.tsbuildinfo
 /.contentlayer/
 /.history
 /.idea
-.env
-.env*
 /.next/
+config.bat
